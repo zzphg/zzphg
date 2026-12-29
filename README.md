@@ -8,7 +8,8 @@
 </p>
 
 
-Me chamo Pedro Henrique Guerreiro Pinto, tenho 20 anos e sou natural da Bahia. Concluí o ensino médio no Colegio Santo Antônio. Atualmente, estou cursando Engenharia de Software na UNIFAN. 
+Me chamo Pedro Henrique Guerreiro Pinto, tenho 20 anos.
+Atualmente, estou cursando Engenharia de Software na UNIFAN. 
 <br/>
 Transformar lógica e código em soluções reais é o que me motiva. Atualmente, estou focado em criar aplicações escaláveis e automatizar processos do dia a dia, construindo uma base sólida tanto no **Front-end** quanto no **Back-end**.
 
